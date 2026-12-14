@@ -1,0 +1,8 @@
+{
+  "name": "safe-save-button",
+  "version": "1.0.0",
+  "description": "Pick the Save button in an admin modal by its text, never by position. Born from an incident where a sync script clicked Delete.",
+  "main": "src/pickSaveButton.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
